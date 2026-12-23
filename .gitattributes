@@ -1,0 +1,7 @@
+* text=auto
+*.html -text
+*.js -text
+*.css -text
+*.json -text
+*.woff2 binary
+*.png binary
